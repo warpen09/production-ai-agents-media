@@ -1,0 +1,36 @@
+{
+ "homework": "HW1 GPU Media Worker \u2014 The Three Lanterns",
+ "run_at_utc": "2026-12-07T19:21:58Z",
+ "backend": "pocket",
+ "endpoint_base": "http://192.168.190.177",
+ "model": "black-forest-labs/FLUX.2-klein-4B",
+ "modality": "image",
+ "n_assets": 2,
+ "scenes": {
+  "1": "The Letter",
+  "4": "The Whispering Woods",
+  "5": "The Fox Kit",
+  "7": "Lantern Hollow",
+  "11": "The Rope Bridge",
+  "15": "Into the Ravine",
+  "18": "Starforge",
+  "20": "Three Doors",
+  "22": "Papa Alder",
+  "25": "Home"
+ },
+ "seed": 42,
+ "seed_notes": [],
+ "generation_times_s": {
+  "11": 16.174,
+  "15": 16.11
+ },
+ "median_s": 16.142,
+ "min_s": 16.11,
+ "max_s": 16.174,
+ "first_call_s": 16.174,
+ "total_wall_s": 32.3,
+ "startup_s": null,
+ "load_s": null,
+ "gpu": null,
+ "price_hour_usd": null
+}

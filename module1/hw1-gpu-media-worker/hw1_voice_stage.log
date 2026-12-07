@@ -1,0 +1,16 @@
+unloaded Z-Image in 0.94s
+VoxCPM2 RUNNING after 9.53s
+PROBE FAIL /v1/audio/speech ['model', 'input', 'voice']: HTTP Error 400: Bad Request
+PROBE OK /v1/audio/speech body_keys=['model', 'input'] content-type=audio/wav bytes=476204
+first bytes: b'RIFF$D\x07\x00WAVEfmt \x10\x00\x00\x00\x01\x00\x01\x00'
+voice 01:   2.9s 476204B audio/wav
+voice 02:   3.0s 553004B audio/wav
+voice 03:   2.8s 506924B audio/wav
+voice 04:   2.5s 399404B audio/wav
+voice 05:   2.5s 430124B audio/wav
+voice 06:   3.5s 629804B audio/wav
+voice 07:   2.5s 430124B audio/wav
+voice 08:   2.8s 445484B audio/wav
+voice 09:   2.9s 522284B audio/wav
+voice 10:   2.9s 476204B audio/wav
+VOICE STAGE DONE

@@ -1,0 +1,154 @@
+{
+  "started": "2026-11-27T20:19:14Z",
+  "image_unload_s": 0.82,
+  "image_startup_load_s": 3.43,
+  "image_assets": [
+    {
+      "file": "hw1_card_01.png",
+      "scene": "sitting on a snow-covered hillside at dusk, two snowy fir trees, wrapped presents nearby",
+      "seed": 7,
+      "time_s": 56.26,
+      "sha256": "a3565a808d30fcc7"
+    },
+    {
+      "file": "hw1_card_02.png",
+      "scene": "in front of a tall decorated Christmas tree with glowing fairy lights and wrapped presents",
+      "seed": 7,
+      "time_s": 49.71,
+      "sha256": "313948807c123d05"
+    },
+    {
+      "file": "hw1_card_03.png",
+      "scene": "beside a crackling fireplace with red stockings hanging on the mantel, warm light",
+      "seed": 7,
+      "time_s": 49.79,
+      "sha256": "a019dcf91f30ad97"
+    },
+    {
+      "file": "hw1_card_04.png",
+      "scene": "in a snowy garden next to a cheerful snowman wearing a red hat",
+      "seed": 7,
+      "time_s": 49.71,
+      "sha256": "b21995a578790302"
+    },
+    {
+      "file": "hw1_card_05.png",
+      "scene": "at a candlelit window looking out over a snowy night, frost on the glass",
+      "seed": 7,
+      "time_s": 49.85,
+      "sha256": "b02b575a51bafc82"
+    },
+    {
+      "file": "hw1_card_06.png",
+      "scene": "at a Christmas market with glowing stalls, string lights and a snow globe",
+      "seed": 7,
+      "time_s": 49.81,
+      "sha256": "04e3af73d0fbd75d"
+    },
+    {
+      "file": "hw1_card_07.png",
+      "scene": "wrapping a present with a spool of red ribbon and a pair of scissors",
+      "seed": 7,
+      "time_s": 49.75,
+      "sha256": "0add7ffb8230fea1"
+    },
+    {
+      "file": "hw1_card_08.png",
+      "scene": "by a window on a starry night, a brass telescope on a tripod pointing at the stars",
+      "seed": 7,
+      "time_s": 49.88,
+      "sha256": "371669a2d85a4653"
+    },
+    {
+      "file": "hw1_card_09.png",
+      "scene": "pulling a small sleigh loaded with presents through deep snow",
+      "seed": 7,
+      "time_s": 49.71,
+      "sha256": "040a2825c2a89637"
+    },
+    {
+      "file": "hw1_card_10.png",
+      "scene": "watching New Year fireworks over a snowy village at midnight",
+      "seed": 7,
+      "time_s": 49.64,
+      "sha256": "3d64364e4abb3d25"
+    }
+  ],
+  "voice_prep_unload_s": 0.94,
+  "voice_startup_load_s": 9.53,
+  "voice_assets": [
+    {
+      "file": "hw1_voice_01.wav",
+      "text": "Happy holidays from your little fox friend. Wishing you a cozy, bright season.",
+      "time_s": 2.92,
+      "bytes": 476204,
+      "content_type": "audio/wav"
+    },
+    {
+      "file": "hw1_voice_02.wav",
+      "text": "May your Christmas tree be tall, your presents be wrapped, and your heart be full.",
+      "time_s": 3.01,
+      "bytes": 553004,
+      "content_type": "audio/wav"
+    },
+    {
+      "file": "hw1_voice_03.wav",
+      "text": "Here's to warm fires, hot cocoa, and the people who make winter feel like home.",
+      "time_s": 2.81,
+      "bytes": 506924,
+      "content_type": "audio/wav"
+    },
+    {
+      "file": "hw1_voice_04.wav",
+      "text": "A little snow, a little sparkle, and a whole lot of love. Happy holidays!",
+      "time_s": 2.53,
+      "bytes": 399404,
+      "content_type": "audio/wav"
+    },
+    {
+      "file": "hw1_voice_05.wav",
+      "text": "May every candle you light this season shine a little brighter for someone.",
+      "time_s": 2.47,
+      "bytes": 430124,
+      "content_type": "audio/wav"
+    },
+    {
+      "file": "hw1_voice_06.wav",
+      "text": "Wishing you a holiday market of tiny joys: warm drinks, soft lights, good company.",
+      "time_s": 3.52,
+      "bytes": 629804,
+      "content_type": "audio/wav"
+    },
+    {
+      "file": "hw1_voice_07.wav",
+      "text": "Hope your presents are wrapped with patience and opened with delight.",
+      "time_s": 2.52,
+      "bytes": 430124,
+      "content_type": "audio/wav"
+    },
+    {
+      "file": "hw1_voice_08.wav",
+      "text": "Look up tonight. The stars are out, and so are we. Happy holidays.",
+      "time_s": 2.84,
+      "bytes": 445484,
+      "content_type": "audio/wav"
+    },
+    {
+      "file": "hw1_voice_09.wav",
+      "text": "May your path through the snow be short, and your home be warm when you arrive.",
+      "time_s": 2.91,
+      "bytes": 522284,
+      "content_type": "audio/wav"
+    },
+    {
+      "file": "hw1_voice_10.wav",
+      "text": "A happy new year, full of new light. From your fox friend, with love.",
+      "time_s": 2.93,
+      "bytes": 476204,
+      "content_type": "audio/wav"
+    }
+  ],
+  "voice_endpoint": "/v1/audio/speech",
+  "cleanup_s": 0.92,
+  "finished": "2026-11-27T20:29:35Z"
+}

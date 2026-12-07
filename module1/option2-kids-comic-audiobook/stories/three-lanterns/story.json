@@ -1,0 +1,290 @@
+{
+  "title": "The Three Lanterns",
+  "subtitle": "A bedtime adventure about kindness, courage, and staying together",
+  "moral": "Kindness, courage, and togetherness are what truly make us grow. Be self-reliant, rely on each other, and never be afraid to ask for help.",
+  "cast": {
+    "narrator": {
+      "slot": 1,
+      "role": "narrator",
+      "desc": "Warm, unhurried bedtime storyteller",
+      "nebius_voice": "sage"
+    },
+    "vivian": {
+      "slot": 2,
+      "role": "child",
+      "desc": "9-year-old girl, brave and kind, the heart of the pair",
+      "personalize": "child",
+      "nebius_voice": "coral"
+    },
+    "nathaniel": {
+      "slot": 3,
+      "role": "child",
+      "desc": "10-year-old boy, steady and clever, the steady hand",
+      "personalize": "child2",
+      "nebius_voice": "cedar"
+    },
+    "grandmother": {
+      "slot": 4,
+      "role": "guest",
+      "desc": "Gentle elder, keeper of the cottage",
+      "nebius_voice": "amber"
+    },
+    "papa": {
+      "slot": 4,
+      "role": "guest",
+      "desc": "The wise alchemist father, Alder",
+      "nebius_voice": "onyx"
+    },
+    "mayor_mirella": {
+      "slot": 4,
+      "role": "guest",
+      "desc": "Mayor of Lantern Hollow, kind and formal",
+      "nebius_voice": "shimmer"
+    },
+    "lantern_maker": {
+      "slot": 4,
+      "role": "guest",
+      "desc": "Old glass lantern-maker of Lantern Row",
+      "nebius_voice": "ash"
+    },
+    "mason_mayor": {
+      "slot": 4,
+      "role": "guest",
+      "desc": "Mason mayor of Bridgefall, worried stone-carver",
+      "nebius_voice": "rust"
+    },
+    "mayor_ember": {
+      "slot": 4,
+      "role": "guest",
+      "desc": "Blacksmith mayor of Starforge, grin like a spark",
+      "nebius_voice": "ballad"
+    }
+  },
+  "scenes": [
+    {
+      "panel": 1, "page": 1, "title": "The Letter",
+      "lines": [
+        {"speaker": "narrator", "text": "A quiet evening settled over the little cottage at the edge of the Whispering Woods."},
+        {"speaker": "vivian", "text": "A letter for us?!"},
+        {"speaker": "papa", "text": "I have gone far to brew something only my children can receive. Follow the three lanterns. Meet me at the last one. — Papa."},
+        {"speaker": "narrator", "text": "The ink glowed faintly gold, as if the words themselves were lit from within."},
+        {"speaker": "vivian", "text": "Three lanterns... Papa's gone to the last one!"},
+        {"speaker": "nathaniel", "text": "Then we follow, sister. Together."}
+      ]
+    },
+    {
+      "panel": 2, "page": 1, "title": "Packing with Grandmother",
+      "lines": [
+        {"speaker": "grandmother", "text": "Light comes in three kinds, dear. Kindness, courage, and staying together."},
+        {"speaker": "narrator", "text": "Grandmother helped them pack the satchel — bread, rope, and Papa's old brass lantern."},
+        {"speaker": "vivian", "text": "We'll carry it, Grandma. All three kinds."},
+        {"speaker": "narrator", "text": "The brass lantern hummed softly in their hands, warm as a promise."}
+      ]
+    },
+    {
+      "panel": 3, "page": 1, "title": "The First Clue",
+      "lines": [
+        {"speaker": "narrator", "text": "The first clue was drawn in Papa's own hand on the back of the map."},
+        {"speaker": "vivian", "text": "Where the river forgets its name, a town lights a thousand flames."},
+        {"speaker": "nathaniel", "text": "A thousand flames... I can't wait to see it."},
+        {"speaker": "narrator", "text": "They set off into the dusk, the lantern swinging between them."}
+      ]
+    },
+    {
+      "panel": 4, "page": 2, "title": "The Whispering Woods",
+      "lines": [
+        {"speaker": "narrator", "text": "In the Whispering Woods, a great fallen log blocked the only path."},
+        {"speaker": "nathaniel", "text": "I'll plan the route around it — you roll it, I'll steer!"},
+        {"speaker": "vivian", "text": "One of us plans, one of us pushes. We did it!"},
+        {"speaker": "narrator", "text": "Roll, steer, roll, steer — the log cleared the path. Teamwork, the first lesson."}
+      ]
+    },
+    {
+      "panel": 5, "page": 2, "title": "The Fox Kit",
+      "lines": [
+        {"speaker": "narrator", "text": "A soft cry — a fox kit, tangled deep in the blackberry brambles."},
+        {"speaker": "nathaniel", "text": "We have to help it! But the sun is setting, Viv..."},
+        {"speaker": "vivian", "text": "Kindness first. The road can wait."},
+        {"speaker": "narrator", "text": "They spent the whole evening freeing it, clipping only what was needed."}
+      ]
+    },
+    {
+      "panel": 6, "page": 2, "title": "Cinder the Guide",
+      "lines": [
+        {"speaker": "narrator", "text": "At dawn, the freed kit — Cinder — trotted up to them, tail high."},
+        {"speaker": "vivian", "text": "Cinder! You followed us!"},
+        {"speaker": "nathaniel", "text": "See, sister? The road remembers."},
+        {"speaker": "narrator", "text": "Cinder led them safely across the misty bog. Kindness, paid back."}
+      ]
+    },
+    {
+      "panel": 7, "page": 3, "title": "Lantern Hollow",
+      "lines": [
+        {"speaker": "narrator", "text": "On the far side of the pass, lights bloomed on the hills below."},
+        {"speaker": "vivian", "text": "A thousand flames... it's Lantern Hollow!"},
+        {"speaker": "nathaniel", "text": "First lantern. We're close."},
+        {"speaker": "narrator", "text": "The whole town glowed like a field of fallen stars."}
+      ]
+    },
+    {
+      "panel": 8, "page": 3, "title": "Town Map: Lantern Hollow",
+      "lines": [
+        {"speaker": "narrator", "text": "In the mayor's hall, Mayor Mirella unrolled the town map and pressed it into their hands."},
+        {"speaker": "mayor_mirella", "text": "Take the Lantern Row to the Clock Tower, then cross at the Ford. The next lantern waits beyond the river."},
+        {"speaker": "mayor_mirella", "text": "Go with my blessing, little lanterns. The town will watch over you."}
+      ]
+    },
+    {
+      "panel": 9, "page": 3, "title": "The Scattered Glass",
+      "lines": [
+        {"speaker": "narrator", "text": "CRASH! The old lantern-maker's crate burst open on the cobblestones — glass lanterns everywhere!"},
+        {"speaker": "lantern_maker", "text": "My life's work! The whole Lantern Row's light!"},
+        {"speaker": "vivian", "text": "One, two, three... every last piece."},
+        {"speaker": "narrator", "text": "No time to be scared of the glass. Vivian swept every shard; Nathaniel bent the frames back true."},
+        {"speaker": "lantern_maker", "text": "You rebuilt my light... and my heart, children."},
+        {"speaker": "narrator", "text": "The maker's eyes shone brighter than any lantern he had ever made."}
+      ]
+    },
+    {
+      "panel": 10, "page": 3, "title": "Cocoa and a Riddle",
+      "lines": [
+        {"speaker": "vivian", "text": "Thank you, sir. Your light is safe now."},
+        {"speaker": "narrator", "text": "For their kindness, the maker pressed two mugs of hot cocoa into their hands — the warmest thing in Hollow."},
+        {"speaker": "lantern_maker", "text": "Cross where no bridge stands, and the water does the walking."},
+        {"speaker": "nathaniel", "text": "The water does the walking... a ford? A ferry?"},
+        {"speaker": "narrator", "text": "And with the cocoa came a riddle card, sealed with a drop of wax — the next clue."}
+      ]
+    },
+    {
+      "panel": 11, "page": 4, "title": "The Rope Bridge",
+      "lines": [
+        {"speaker": "narrator", "text": "The road ended at a cliff. Below: Bridgefall, its arches lost in mist. Across: a rope bridge, swaying in the wind."},
+        {"speaker": "nathaniel", "text": "The riddle! 'The water does the walking' — the bridge IS the ford!"},
+        {"speaker": "vivian", "text": "Rain's coming. We cross now, or not at all."}
+      ]
+    },
+    {
+      "panel": 12, "page": 4, "title": "Across!",
+      "lines": [
+        {"speaker": "narrator", "text": "The bridge LURCHED in the wind! Nathaniel's hand slipped the rope — but Vivian caught him with a knot she learned from Papa."},
+        {"speaker": "vivian", "text": "Hold my knot, brother! Papa's double loop — it never lets go!"},
+        {"speaker": "nathaniel", "text": "We did it! The knot held — and so did we!"},
+        {"speaker": "narrator", "text": "Soaked to the bone and grinning ear to ear, they stepped onto Bridgefall stone."}
+      ]
+    },
+    {
+      "panel": 13, "page": 4, "title": "Bridgefall",
+      "lines": [
+        {"speaker": "narrator", "text": "Bridgefall! A stonemason town of arches and bell-towers, carved from the living rock of the ravine."},
+        {"speaker": "mason_mayor", "text": "Welcome, travelers! But Bridgefall has a problem... the Great Arch's bell has fallen into the ravine."},
+        {"speaker": "narrator", "text": "The mason mayor's face was as worried as the stone he shaped all day."}
+      ]
+    },
+    {
+      "panel": 14, "page": 4, "title": "Town Map: Bridgefall",
+      "lines": [
+        {"speaker": "narrator", "text": "Before any challenge, the masons showed them the town board in the square — the map of Bridgefall, carved in stone."},
+        {"speaker": "mason_mayor", "text": "The bell is our town's heartbeat. If it stays in the ravine, Bridgefall falls silent."},
+        {"speaker": "vivian", "text": "Then we'll bring it back. We're good with ropes."}
+      ]
+    },
+    {
+      "panel": 15, "page": 5, "title": "Into the Ravine",
+      "lines": [
+        {"speaker": "narrator", "text": "The brave stonemasons hesitated at the rim — the ravine was dark and deep. But Vivian stepped forward, rope in hand."},
+        {"speaker": "vivian", "text": "I'll go down. Nathaniel, belay me — and hold the rope like the bridge knot!"},
+        {"speaker": "narrator", "text": "Down she went, lantern swinging. Nathaniel belayed every inch — the same knot, the same trust."},
+        {"speaker": "vivian", "text": "Got the loop around the bell! Pull me up, brother!"}
+      ]
+    },
+    {
+      "panel": 16, "page": 5, "title": "The Bell Rings",
+      "lines": [
+        {"speaker": "narrator", "text": "Together they hauled the bell back up — and the masons rang it across the whole ravine. BOOOONG!"},
+        {"speaker": "mason_mayor", "text": "The bell! Our heartbeat is back!"},
+        {"speaker": "vivian", "text": "Where stars are smelted in iron, the night becomes a forge."},
+        {"speaker": "nathaniel", "text": "Stars smelted in iron... a forge in the night sky?"},
+        {"speaker": "narrator", "text": "Nailed into the Great Arch: the next clue. And in their hands — Bridgefall's famous round bread, still warm."}
+      ]
+    },
+    {
+      "panel": 17, "page": 6, "title": "The Night Road",
+      "lines": [
+        {"speaker": "narrator", "text": "The Night Road climbed over the dark mountains. The moon walked beside them — and Cinder kept them company."},
+        {"speaker": "nathaniel", "text": "It's spooky... but with you two and Cinder, I'm not scared."},
+        {"speaker": "vivian", "text": "Together, the dark is just... a place we walk through."},
+        {"speaker": "narrator", "text": "Every time a shadow loomed, Vivian would hold Nathaniel's hand — and he would hold hers back."}
+      ]
+    },
+    {
+      "panel": 18, "page": 7, "title": "Starforge",
+      "lines": [
+        {"speaker": "narrator", "text": "Above the clouds, shining like a fallen star: STARFORGE. Its forges burned like starlight itself."},
+        {"speaker": "vivian", "text": "Papa's last lantern... it's right there, at the top of the Spire!"},
+        {"speaker": "narrator", "text": "Down the mountain path, the town spread out below — iron houses, glowing windows, hammers ringing like music."}
+      ]
+    },
+    {
+      "panel": 19, "page": 7, "title": "Town Map: Starforge",
+      "lines": [
+        {"speaker": "narrator", "text": "In the forge-square, Mayor Ember — the blacksmith mayor — met them with hammer in hand and a grin like a spark."},
+        {"speaker": "mayor_ember", "text": "The children of the Alchemist! I knew you'd come. Here — the map of Starforge."},
+        {"speaker": "mayor_ember", "text": "One more step, children. The Spire is yours."},
+        {"speaker": "narrator", "text": "On the map, a red star marked the Alchemy Spire — and a dashed fire-line led straight to its door."}
+      ]
+    },
+    {
+      "panel": 20, "page": 7, "title": "Three Doors",
+      "lines": [
+        {"speaker": "narrator", "text": "At the top of the Spire: three doors, each with a golden knocker and one question carved above it."},
+        {"speaker": "narrator", "text": "What did you give away? What did you face alone? What did you hold together?"},
+        {"speaker": "vivian", "text": "Don't be scared. We've already answered these on the road."},
+        {"speaker": "narrator", "text": "Father's final test. Three doors. Three questions. And only one door that would open."}
+      ]
+    },
+    {
+      "panel": 21, "page": 7, "title": "The Three Answers",
+      "lines": [
+        {"speaker": "narrator", "text": "The answers came from the road itself: the fox kit they freed — KINDNESS. The dark ravine they faced — COURAGE. And the rope bridge, the bell's rope — what they held together. TEAMWORK."},
+        {"speaker": "vivian", "text": "We did it! All three answers — from the road itself!"},
+        {"speaker": "narrator", "text": "The third door swung open with a warm golden light — and a familiar voice from inside."}
+      ]
+    },
+    {
+      "panel": 22, "page": 8, "title": "Papa Alder",
+      "lines": [
+        {"speaker": "papa", "text": "You made it, my lanterns. Both of you. Together."},
+        {"speaker": "narrator", "text": "Inside the Spire, waiting with a smile like sunrise: ALDER. Their father. The wise alchemist."},
+        {"speaker": "vivian", "text": "Every town, every test — it was all for us. For growing."}
+      ]
+    },
+    {
+      "panel": 23, "page": 8, "title": "The Brew of Growing Bravery",
+      "lines": [
+        {"speaker": "narrator", "text": "On the alchemist's table: the Brew of Growing Bravery, glowing warm gold in its crystal flask."},
+        {"speaker": "papa", "text": "Drink, my lanterns. And see what the road has already made of you."},
+        {"speaker": "vivian", "text": "We don't need magic to be brave, Papa. The road gave it to us."},
+        {"speaker": "narrator", "text": "They each drank. Nothing transformed — instead, each felt sturdier, braver, kinder. More 'us.' The potion was a mirror of what the journey already gave them."}
+      ]
+    },
+    {
+      "panel": 24, "page": 8, "title": "Homebound",
+      "lines": [
+        {"speaker": "narrator", "text": "Homebound, star by star, they carried the potion and the memories. Cinder waved from the mountain pass."},
+        {"speaker": "vivian", "text": "Goodbye, Cinder! Thank you for the kindness you paid back!"},
+        {"speaker": "nathaniel", "text": "Whatever road comes next — we'll walk it together."},
+        {"speaker": "narrator", "text": "Hand in hand, the way they had been since the very first step out of the cottage door."}
+      ]
+    },
+    {
+      "panel": 25, "page": 9, "title": "Home",
+      "lines": [
+        {"speaker": "narrator", "text": "At home, the potion glowed on the windowsill — warm gold, steady as a heartbeat. Grandmother was waiting at the door."},
+        {"speaker": "grandmother", "text": "You came back braver than you left. I could see it from the hill."},
+        {"speaker": "vivian", "text": "Kindness, courage, and togetherness — that's what truly makes us grow."},
+        {"speaker": "narrator", "text": "The road made them brave. The potion just proved it."},
+        {"speaker": "narrator", "text": "And that, little one, is the secret of the three lanterns: kindness, courage, and togetherness are what truly make us grow. Be self-reliant, rely on each other, and never be afraid to ask for help. Good night."}
+      ]
+    }
+  ]
+}

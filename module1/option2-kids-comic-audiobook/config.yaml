@@ -1,0 +1,31 @@
+# Pipeline config — kids comic + audiobook (The Three Lanterns)
+# Secrets live in env vars / the auth file, never in this file.
+
+tts_backend: local        # local (Pocket VibeVoice, $0) | nebius (named voices, ~$0.20/book)
+
+local:
+  base_url: http://192.168.190.177
+  api_key_env: TIINY_API_KEY
+  model: microsoft/VibeVoice-1.5B
+  speed: 0.9              # bedtime pacing (1.0 = normal)
+
+nebius:                   # used when tts_backend: nebius (or for image/LLM stages)
+  base_url: https://api.tokenfactory.nebius.com/v1
+  api_key_env: NEBIUS_API_KEY
+  tts_model: gpt-4o-mini-tts
+  image_model: gpt-image-1
+  llm_model: gpt-5-mini   # story adaptation / personalization
+
+budget:                   # Nebius spend guard (local spend is $0)
+  limit_usd: 25.0         # the whole-class limit
+  warn_pct: 80
+
+audio:
+  scene_gap_s: 1.5        # silence between scenes
+  fade_in_s: 0.8
+  fade_out_s: 2.0
+  sample_rate: 44100
+
+stirling:
+  base_url: https://2f928baf.warpen09.olares.com
+  auth_file: /opt/data/scripts/legal/stirling_auth

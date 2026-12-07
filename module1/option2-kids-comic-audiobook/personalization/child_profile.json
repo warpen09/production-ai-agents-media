@@ -1,0 +1,14 @@
+{
+  "_doc": "Personalize the story for your child/children. The pipeline renames the child characters in ALL scene text (comic captions + audiobook) before any stage runs. Leave names as-is for the default Vivian & Nathaniel story.",
+  "child": {
+    "name": "Vivian",
+    "age": 9,
+    "voice_ref": null
+  },
+  "child2": {
+    "name": "Nathaniel",
+    "age": 10,
+    "voice_ref": null
+  },
+  "_voice_ref_doc": "Set voice_ref to a path of a 3-second wav of the child's real voice. Current status: the Pocket VibeVoice build ignores reference audio (verified 2026-11-30), so this is stored for future backends (VibeVoice with cloning, or a cloning TTS) — the field is already wired through the cast."
+}

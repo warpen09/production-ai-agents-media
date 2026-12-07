@@ -1,0 +1,12 @@
+# generated intermediates + regenerable outputs (committed: panels, audiobook.mp3)
+# comic.pdf is excluded — regenerate with: python3 pipeline/run_pipeline.py comic
+out/three-lanterns/scene_*.wav
+out/three-lanterns/audiobook_master.wav
+out/three-lanterns/comic_bundle.zip
+out/three-lanterns/comic.html
+out/three-lanterns/comic.pdf
+out/*.log
+__pycache__/
+*.pyc
+# local backups of superseded panels (old versions remain in git history)
+stories/three-lanterns/panels/backup-*/
